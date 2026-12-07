@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnUploadFloorPlan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload Floor Plan"/>
+
+    <ImageView
+        android:id="@+id/ivFloorPlanPreview"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginTop="16dp"
+        android:background="#EEEEEE"
+        android:scaleType="centerCrop"/>
+
+    <Button
+        android:id="@+id/btnAddRoomManual"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Room Manually"
+        android:layout_marginTop="16dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRooms"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnGenerate3D"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Generate 3D Model"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
